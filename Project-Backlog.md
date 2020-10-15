@@ -129,6 +129,8 @@ Project Backlog For Boromi
 
 ## <span id = "Location">Location</span>
 
+## <span id = "Location">Location</span>
+
 <table class="table table-striped table-bordered">
 <thead>
 <tr>
@@ -137,5 +139,24 @@ Project Backlog For Boromi
 <th>Risk Level</th>
 <th>Estimate Size(Hours)</th>
 <th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US 09.01.01</td>
+<td>As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.</td>
+<td>11.5</td>
+<td>High</td>
+<td>Not Yet</td>
+</tr>
+<tr>
+<td>US 09.02.01</td>
+<td>As a borrower, I want to view the geo location of where to receive a book I will be borrowing.</td>
+<td>4.5</td>
+<td>Medium</td>
+<td>Not Yet</td>
+</tr>
+</tbody>
+</table>
 
 </table>
