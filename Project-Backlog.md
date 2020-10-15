@@ -36,49 +36,49 @@ Project Backlog For Boromi
 <td>As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).<\td>
 <td>High<\td>
 <td>10<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 01.02.01<\td>
 <td>As an owner, I want the book description by scanning it off the book (at least the ISBN).<\td>
 <td>High<\td>
 <td>11<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 01.03.01<\td>
 <td>As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.<\td>
 <td>Medium<\td>
 <td>5<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 01.04.01<\td>
 <td>As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.<\td>
 <td>Low<\td>
 <td>3<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 01.05.01<\td>
 <td>As an owner, I want to view a list of all my books, filtered by status.<\td>
 <td>Low<\td>
 <td>3<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 01.06.01<\td>
 <td>As an owner, I want to view and edit a book description in my books.<\td>
 <td>Medium<\td>
 <td>4<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 01.07.01<\td>
 <td>As an owner, I want to delete a book in my books.<\td>
 <td>High<\td>
 <td>7<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 </table>
 
@@ -98,21 +98,21 @@ Project Backlog For Boromi
 <td>As an owner or borrower, I want a profile with a unique username and my contact information.<\td>
 <td>High<\td>
 <td>10<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 02.02.01<\td>
 <td>As an owner or borrower, I want to edit the contact information in my profile.<\td>
 <td>Medium<\td>
 <td>4<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 02.03.01<\td>
 <td>As an owner or borrower, I want to retrieve and show the profile of a presented username.<\td>
 <td>Low<\td>
 <td>5<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 </table>
 
@@ -131,14 +131,14 @@ Project Backlog For Boromi
 <td>As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.<\td>
 <td>Medium<\td>
 <td>7<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 03.02.01<\td>
 <td>As a borrower, I want search results to show each book with its description, owner username, and status.<\td>
 <td>Low<\td>
 <td>5<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 </table>
 
@@ -157,28 +157,28 @@ Project Backlog For Boromi
 <td>As a borrower, I want to request a book that is not currently accepted or borrowed.<\td>
 <td>Medium<\td>
 <td>5<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 04.02.01<\td>
 <td>As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.<\td>
 <td>Low<\td>
 <td>3<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 04.03.01<\td>
 <td>As an owner, I want to be notified of a request.<\td>
 <td>High<\td>
 <td>10<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 <tr>
 <td>US 04.04.01<\td>
 <td>As an owner, I want to view all the requests on one of my books.<\td>
 <td>Low<\td>
 <td>4<\td>
-<td><\td>
+<td>Not Yet<\td>
 </tr>
 </table>
 
