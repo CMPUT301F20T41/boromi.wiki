@@ -1,14 +1,14 @@
-Project Backlog For Boromi
+Project Backlog For Boromi 📚
 ## Story Rationale Overview
-### 1. [Books](#Books)
-### 2. [User Profile](#UserProfile)
-### 3. [Searching](#Searching)
-### 4. [Requesting](#Requesting)
-### 5. [Accepting](#Accepting)
-### 6. [Borrowing](#Borrowing)
-### 7. [Returning](#Returning)
-### 8. [Photographs](#Photographs)
-### 9. [Location](#Location) 
+### 1. [Books](#Books) 📚
+### 2. [User Profile](#UserProfile) 👥
+### 3. [Searching](#Searching) 🔎
+### 4. [Requesting](#Requesting) 🙇
+### 5. [Accepting](#Accepting) ✅
+### 6. [Borrowing](#Borrowing) 🤲📚
+### 7. [Returning](#Returning) 👋
+### 8. [Photographs](#Photographs) 📷
+### 9. [Location](#Location) 📍
 ## <span id = "Books">Books</span>
 <table class="table table-striped table-bordered">
    <thead>
