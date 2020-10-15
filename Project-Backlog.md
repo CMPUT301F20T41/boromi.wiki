@@ -4,7 +4,7 @@ Project Backlog For Boromi
 
 ### 1. [Books](#Books)
 
-### 2. [User Profile](#UserProfile)
+### 2. [User Profile](#User Profile)
 
 ### 3. [Searching](#Searching)
 
@@ -35,7 +35,7 @@ Project Backlog For Boromi
 </table>
 
 
-## <span id = "UserProfile">User Profile</span>
+## <span id = "User Profile">User Profile</span>
 
 <table class="table table-striped table-bordered">
 <thead>
