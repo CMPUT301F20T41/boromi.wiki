@@ -87,44 +87,6 @@ Project Backlog For Boromi
 
 </table>
 
-## <span id = "Borrowing">Borrowing</span>
-
-<table class="table table-striped table-bordered">
-<thead>
-<tr>
-<th>Task ID</th>
-<th>Rationale</th>
-<th>Risk Level</th>
-<th>Estimate Size(Hours)</th>
-<th>Status</th>
-
-</table>
-
-## <span id = "Accepting">Accepting</span>
-
-<table class="table table-striped table-bordered">
-<thead>
-<tr>
-<th>Task ID</th>
-<th>Rationale</th>
-<th>Risk Level</th>
-<th>Estimate Size(Hours)</th>
-<th>Status</th>
-
-</table>
-
-## <span id = "Accepting">Accepting</span>
-
-<table class="table table-striped table-bordered">
-<thead>
-<tr>
-<th>Task ID</th>
-<th>Rationale</th>
-<th>Risk Level</th>
-<th>Estimate Size(Hours)</th>
-<th>Status</th>
-
-</table>
 
 ## <span id = "Borrowing">Borrowing</span>
 
