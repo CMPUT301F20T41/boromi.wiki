@@ -94,19 +94,19 @@ The Barcode Scanning Interface will be the default android camera interface.
 
 ![Scanner](https://user-images.githubusercontent.com/39068407/96191968-60019600-0f02-11eb-8da1-6bafd2988d78.png)
 
-* If the book is one which an owner has accepted to give away then a "Start Giveaway Process" action will popup
+If the book is one which an owner has accepted to give away then a "Start Giveaway Process" action will popup
 
 ![Owner Initializing](https://user-images.githubusercontent.com/39068407/96191967-5f68ff80-0f02-11eb-9aea-16c527bb0965.png)
 
-* If the book is one which a borrower has been accepted to borrow then a "Finalize Giveaway Process" action will popup
+If the book is one which a borrower has been accepted to borrow then a "Finalize Giveaway Process" action will popup
 
 ![Borrower Confirming](https://user-images.githubusercontent.com/39068407/96191962-5ed06900-0f02-11eb-8e1b-31de5e922eeb.png)
 
-* If the book is one which a borrower is borrowing and has chosen to return, a "Initialize Return Process" action will popup
+If the book is one which a borrower is borrowing and has chosen to return, a "Initialize Return Process" action will popup
 
 ![Borrower Initializing](https://user-images.githubusercontent.com/39068407/96191971-609a2c80-0f02-11eb-8d9e-a9cb5b50d47a.png)
 
-* If the book is one which an owner is getting back from an owner, a "Finalize Return Process" action will popup
+If the book is one which an owner is getting back from an owner, a "Finalize Return Process" action will popup
 
 ![Owner Confirming](https://user-images.githubusercontent.com/39068407/96191970-609a2c80-0f02-11eb-8b67-d78b7ff50f4b.png)
 
