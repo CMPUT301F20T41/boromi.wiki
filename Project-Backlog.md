@@ -69,7 +69,7 @@ Project Backlog For Boromi 📚
       </tr>
 </table>
 
-## <span id = "User">User Profile</span>
+## <span id = "User">User</span>
 <table class="table table-striped table-bordered">
    <thead>
       <tr>
