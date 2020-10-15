@@ -124,10 +124,19 @@ Project Backlog For Boromi
 <th>Risk Level</th>
 <th>Estimate Size(Hours)</th>
 <th>Status</th>
-
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US 08.01.01</td>
+<td>As an owner, I want to optionally attach a photograph to a book of mine.</td>
+<td>5</td>
+<td>Medium</td>
+<td>Not Yet</td>
+</tr>
+</tr>
+</tbody>
 </table>
-
-## <span id = "Location">Location</span>
 
 ## <span id = "Location">Location</span>
 
