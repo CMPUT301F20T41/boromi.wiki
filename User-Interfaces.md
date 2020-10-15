@@ -23,7 +23,19 @@ User's may not always remember the password to their account so we added a "Forg
 
 ## Forgot Password Interface
 The Forgot Password Interface is where users will go if they have forgotten their password. The user will input their username to the provided text field and click the "Send" button.
-* If successful, a link to reset the users password will be sent to the email address corresponding the entered username
+* If successful, a link to reset the user's password will be sent to the email address corresponding to the entered username
 * If failed, the app will display an error to show the user what went wrong
 
 ![Forgot Password](https://user-images.githubusercontent.com/39068407/96184462-bd431a80-0ef5-11eb-835c-a6bc851f72dd.png)
+
+## User Books Interfaces
+The User Books Interfaces is a set of interfaces where users can see their available books, requested books, accepted books, and lent books. Each of the 4 categories has its own tab
+* **Available Books:** The User Available Books Interface shows the user all their books which nobody has requested to borrow and are not being lent out to anybody
+* **Requested Books:** The User Requested Books Interface shows the user all their books which are being requested by other users. Users can either accept or deny requests. When the user accepts a request, all other requests for the same book are automatically denied. Users can also delete requested books, in which case all requests for that book will be denied.
+* **Accepted Books:** The User Accepted Books Interface shows the user all their books which they have accepted to give away but have not finalized the giveaway process. Users can delete an accepted book, in which case the accepted request will be reverted
+* **Lent Books:** The User Lent Books Interface shows the user all their books which are currently being lent out to other users. Users can delete a book that is currently being lent out to another user, in which case any record of the book being borrowed will also be deleted.
+
+![My Books - Available](https://user-images.githubusercontent.com/39068407/96186306-7c003a00-0ef8-11eb-941f-b305f9e2beaf.png)
+![My Books - Requests](https://user-images.githubusercontent.com/39068407/96186304-7a367680-0ef8-11eb-9165-75aaae3b5e3f.png)
+![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96186297-76a2ef80-0ef8-11eb-8850-6c524fab7a26.png)
+![My Books - Lent](https://user-images.githubusercontent.com/39068407/96186317-7f93c100-0ef8-11eb-9212-70c0b8493082.png)
