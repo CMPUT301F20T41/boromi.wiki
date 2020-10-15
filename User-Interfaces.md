@@ -20,3 +20,10 @@ The Login Interface is where users will attempt to login with their Username and
 User's may not always remember the password to their account so we added a "Forgot Password" button which will redirect users to the "Forgot Password" interface.
 
 ![Login](https://user-images.githubusercontent.com/39068407/96183836-c41d5d80-0ef4-11eb-9f7e-ef2a6848a87c.png)
+
+## Forgot Password Interface
+The Forgot Password Interface is where users will go if they have forgotten their password. The user will input their username to the provided text field and click the "Send" button.
+* If successful, a link to reset the users password will be sent to the email address corresponding the entered username
+* If failed, the app will display an error to show the user what went wrong
+
+![Forgot Password](https://user-images.githubusercontent.com/39068407/96184462-bd431a80-0ef5-11eb-835c-a6bc851f72dd.png)
