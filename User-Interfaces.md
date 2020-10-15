@@ -86,11 +86,7 @@ The Search Interface is used for searching for books to borrow by a keyword in t
 * US 04.01.01
 
 # Barcode Scanning Interface
-The Barcode Scanning Interface allows users to scan the ISBN on the back of a book and perform an action on it. The Barcode Scanning Interface can be accessed by clicking the "Scan" icon which is on the App Bar.
-
-![title + icon + more](https://user-images.githubusercontent.com/39068407/96193328-2aaa7780-0f05-11eb-9d97-fd37c88d3630.png)
-
-The Barcode Scanning Interface will be the default android camera interface. 
+The Barcode Scanning Interface allows users to scan the ISBN on the back of a book and perform an action on it. The Barcode Scanning Interface can be accessed by clicking the "Scan" icon which is on the App Bar. The Barcode Scanning Interface will be the default android camera interface. 
 
 ![Scanner](https://user-images.githubusercontent.com/39068407/96191968-60019600-0f02-11eb-8da1-6bafd2988d78.png)
 
@@ -116,3 +112,19 @@ If the book is one which an owner is getting back from an owner, a "Finalize Ret
 * US 06.02.01
 * US 07.01.01
 * US 07.02.01
+
+# Add Book Interface
+The Add Book Interface allows users to add a book to their collection. The Add Book Interface can be accessed by clicking the "Add" button in the app bar. To add a book, users must enter the title, author and ISBN of the book (Adding an image is optional)
+
+![Add-Book](https://user-images.githubusercontent.com/39068407/96194177-0c457b80-0f07-11eb-91a0-8f16ed565e88.PNG)
+
+### Requirements Covered
+* US 01.01.01
+
+# Edit Book Interface
+The Edit Book Interface allows users to edit information for a book in their collection. The Edit Book Interface can be accessed by clicking the "3 dot/more" button in the "My Available Books" Interface.
+
+![Edit-Book](https://user-images.githubusercontent.com/39068407/96194174-0bace500-0f07-11eb-89a0-a349070f5de9.PNG)
+
+### Requirements Covered
+* US 01.06.01
