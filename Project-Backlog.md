@@ -1,7 +1,7 @@
 Project Backlog For Boromi 📚
 ## Story Rationale Overview
 ### 1. [Books](#Books) 📚
-### 2. [User Profile](#User) 👥
+### 2. [User](#User) 👥
 ### 3. [Searching](#Searching) 🔎
 ### 4. [Requesting](#Requesting) 🙇
 ### 5. [Accepting](#Accepting) ✅
