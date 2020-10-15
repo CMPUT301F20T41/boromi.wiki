@@ -68,6 +68,7 @@ Project Backlog For Boromi
          <td>Not Yet<\td>
       </tr>
 </table>
+
 ## <span id = "UserProfile">User Profile</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -99,6 +100,7 @@ Project Backlog For Boromi
          <td>Not Yet<\td>
       </tr>
 </table>
+
 ## <span id = "Searching">Searching</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -123,6 +125,7 @@ Project Backlog For Boromi
          <td>Not Yet<\td>
       </tr>
 </table>
+
 ## <span id = "Requesting">Requesting</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -161,6 +164,7 @@ Project Backlog For Boromi
          <td>Not Yet<\td>
       </tr>
 </table>
+
 ## <span id = "Accepting">Accepting</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -211,6 +215,7 @@ Project Backlog For Boromi
       </tr>
    </tbody>
 </table>
+
 ## <span id = "Borrowing">Borrowing</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -247,6 +252,7 @@ Project Backlog For Boromi
       </tr>
    </tbody>
 </table>
+
 ## <span id = "Returning">Returning</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -275,6 +281,7 @@ Project Backlog For Boromi
       </tr>
    </tbody>
 </table>
+
 ## <span id = "Photographs">Photographs</span>
 <table class="table table-striped table-bordered">
    <thead>
@@ -311,6 +318,7 @@ Project Backlog For Boromi
       </tr>
    </tbody>
 </table>
+
 ## <span id = "Location">Location</span>
 <table class="table table-striped table-bordered">
    <thead>
