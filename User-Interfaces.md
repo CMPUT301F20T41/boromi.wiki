@@ -49,3 +49,8 @@ The Other Books Interfaces is a set of interfaces where users can see books they
 ![Their Books - Requested](https://user-images.githubusercontent.com/39068407/96187592-87546500-0efa-11eb-9c66-9205005b863f.png)
 ![Their Books - Borrowed](https://user-images.githubusercontent.com/39068407/96187595-87ecfb80-0efa-11eb-8fa2-c59ddbd861c5.png)
 ![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96187596-87ecfb80-0efa-11eb-99dc-e2af42139899.png)
+
+## Search Interface
+The Search Interface is used for searching for books to borrow by a keyword in the name of the book. The search results will show a list of books that are either available or requested by other users. Each search result will show the Title, Author, ISBN, Owning User, Image, and Status for the book. Each search result will also present a "Place Request" button which will allow the user to place a request on that book.
+
+![Search](https://user-images.githubusercontent.com/39068407/96187864-f467fa80-0efa-11eb-8be1-8adc714e30c9.png)
