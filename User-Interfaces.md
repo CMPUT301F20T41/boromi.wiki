@@ -39,3 +39,13 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 ![My Books - Requests](https://user-images.githubusercontent.com/39068407/96186304-7a367680-0ef8-11eb-9165-75aaae3b5e3f.png)
 ![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96186297-76a2ef80-0ef8-11eb-8850-6c524fab7a26.png)
 ![My Books - Lent](https://user-images.githubusercontent.com/39068407/96186317-7f93c100-0ef8-11eb-9212-70c0b8493082.png)
+
+## Other Books Interfaces
+The Other Books Interfaces is a set of interfaces where users can see books they've requested to borrow, books they've been accepted to borrow and books they're currently borrowing. Each of the 3 categories has its own tab.
+* **Requested Books:** The Other Requested Books Interface shows the user all the books which they have requested to borrow.
+* **Accepted Books:** The Other Accepted Books Interface shows the user all the books which they have been accepted to borrow. For each book in this interface, the can click a "See Location" button which will take the user to the "Book Exchange Map" interface where they can see the location where the exchange will take place
+* **Borrowed Books:** The Other Borrowed BooksInterface shows the user all the books which they are currently borrowing. For each book in this interface, the user can click a "Return" button which will take them to the "Place Pin For Exchange" interface.
+
+![Their Books - Requested](https://user-images.githubusercontent.com/39068407/96187592-87546500-0efa-11eb-9c66-9205005b863f.png)
+![Their Books - Borrowed](https://user-images.githubusercontent.com/39068407/96187595-87ecfb80-0efa-11eb-8fa2-c59ddbd861c5.png)
+![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96187596-87ecfb80-0efa-11eb-99dc-e2af42139899.png)
