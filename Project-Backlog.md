@@ -1,7 +1,7 @@
 Project Backlog For Boromi 📚
 ## Story Rationale Overview
 ### 1. [Books](#Books) 📚
-### 2. [User Profile](#UserProfile) 👥
+### 2. [User Profile](#User) 👥
 ### 3. [Searching](#Searching) 🔎
 ### 4. [Requesting](#Requesting) 🙇
 ### 5. [Accepting](#Accepting) ✅
@@ -69,7 +69,7 @@ Project Backlog For Boromi 📚
       </tr>
 </table>
 
-## <span id = "UserProfile">User Profile</span>
+## <span id = "User">User Profile</span>
 <table class="table table-striped table-bordered">
    <thead>
       <tr>
