@@ -85,7 +85,7 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 # Add Book Interface
 The Add Book Interface allows users to add a book to their collection. The Add Book Interface can be accessed by clicking the "Add" button in the app bar. To add a book, users must enter the title, author and ISBN of the book (Adding an image is optional)
 
-![Add-Book](https://user-images.githubusercontent.com/39068407/96194177-0c457b80-0f07-11eb-91a0-8f16ed565e88.PNG)
+![Add Book](https://user-images.githubusercontent.com/39068407/96301490-8122bf00-0fb4-11eb-96b7-b4cf266b87df.png)
 
 ### Requirements Covered
 * US 01.01.01: As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
@@ -93,7 +93,7 @@ The Add Book Interface allows users to add a book to their collection. The Add B
 # Edit Book Interface
 The Edit Book Interface allows users to edit information for a book in their collection. The Edit Book Interface can be accessed by clicking the "3 dot/more" button in the "My Available Books" Interface.
 
-![Edit-Book](https://user-images.githubusercontent.com/39068407/96194174-0bace500-0f07-11eb-89a0-a349070f5de9.PNG)
+![Edit Book](https://user-images.githubusercontent.com/39068407/96301624-b0d1c700-0fb4-11eb-8d1e-537ad3f8bfe4.png)
 
 ### Requirements Covered
 * **US 01.06.01:** As an owner, I want to view and edit a book description in my books.
@@ -103,7 +103,7 @@ The Edit or Delete Menu Interface allows users to edit or delete one of their bo
 
 **Note: Users should only be able to edit their books that don't have any requests, have not been accepted to borrow, are not being borrowed.**
 
-![Edit-Delete-Menu](https://user-images.githubusercontent.com/39068407/96272587-87507580-0f8b-11eb-95cb-d64290762b26.PNG)
+![Edit Delete Menu](https://user-images.githubusercontent.com/39068407/96301810-f8585300-0fb4-11eb-8a30-fe49b3fe3ce8.png)
 
 ### Requirements Covered
 * **US 01.06.01:** As an owner, I want to view and edit a book description in my books.
@@ -112,9 +112,9 @@ The Edit or Delete Menu Interface allows users to edit or delete one of their bo
 # Book Photo Interfaces
 The Book Photo Interfaces is a collection of Interface that allows users to add, update, or delete a photo on one of their books. Users can add/edit a photo by taking a picture or accessing a picture from their camera roll. Users can access the "Book Photo Menu" Interface (First picture below) by clicking the existing photo/avatar on one of their own books.
 
-![Camera-Menu](https://user-images.githubusercontent.com/39068407/96272592-8881a280-0f8b-11eb-8414-3fdc74148d79.PNG)
-![image 5](https://user-images.githubusercontent.com/39068407/96300815-7287d800-0fb3-11eb-8c89-d52c89b58a2b.png)
-![image 2](https://user-images.githubusercontent.com/39068407/96300818-74519b80-0fb3-11eb-9159-cb2013d5fa42.png)
+![image 12](https://user-images.githubusercontent.com/39068407/96302020-45d4c000-0fb5-11eb-81a0-72bfc7e02ec7.png)
+![image 2](https://user-images.githubusercontent.com/39068407/96302013-43726600-0fb5-11eb-8e38-3dddd8e20b3f.png)
+![image 5](https://user-images.githubusercontent.com/39068407/96302016-44a39300-0fb5-11eb-918e-02db0907711d.png)
 
 ### Requirements Covered
 * US 08.01.01: As an owner, I want to attach a photograph to a book of mine optionally.
@@ -174,7 +174,7 @@ The User Settings Interface allows the user to log out and view and edit their u
 # View Other User Profile Interface
 The View Other User Profile Interface allows users to view the Name and Email Address of another user. This interface can be accessed by tapping the user's username on any of the interfaces where it is made available.
 
-![Other-User-Profile](https://user-images.githubusercontent.com/39068407/96272588-87e90c00-0f8b-11eb-9780-71416dc94c67.PNG)
+![Other User Profile](https://user-images.githubusercontent.com/39068407/96302216-9fd58580-0fb5-11eb-9d9b-c3942ef2dba0.png)
 
 ### Requirements Covered
 * **US 02.03.01**: As an owner or borrower, I want to retrieve and show a presented username profile.
@@ -182,7 +182,8 @@ The View Other User Profile Interface allows users to view the Name and Email Ad
 # Edit Contact Information Interface
 The Edit Contact Information Interface allows users to change either their Email Address or their First Name. The Interface provides two text fields where users can enter their updated information and a button to confirm their changes.
 
-![Edit-Contact-Info](https://user-images.githubusercontent.com/39068407/96272593-8881a280-0f8b-11eb-817d-b9dd7edf1f82.PNG)
+![Edit Contact Information](https://user-images.githubusercontent.com/39068407/96302281-c4c9f880-0fb5-11eb-81da-43ad2c5a7868.png)
+
 ### Requirements Covered
 * **US 02.02.01:** As an owner or borrower, I want to edit my profile's contact information.
 
