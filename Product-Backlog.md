@@ -1,4 +1,4 @@
-Project Backlog For Boromi 📚
+Product Backlog For Boromi 📚
 ## Story Rationale Overview
 ### 1. [Books](#Books) 📚
 ### 2. [User](#User) 👥
