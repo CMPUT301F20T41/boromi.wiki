@@ -3,7 +3,7 @@
 * #### [Create Account Interface](#CreateAccount)
 
 
-## <span id = "WelcomeInterface">Welcome Interface</span>
+# <span id = "Welcome">Welcome Interface</span>
 The Welcome Interface is the first thing Boromi users will see when they install the app. Here they are greeted with a friendly call to action which prompts them to either create an account or login with an existing account. 
 * Clicking the "Create An Account" button will bring them to the "Create Account" interface.
 * Clicking the "Login" button will bring them to the "Login" interface.
@@ -13,7 +13,7 @@ The Welcome Interface is the first thing Boromi users will see when they install
 ### Requirements Covered
 This interface doesn't explicitly cover any requirements but is essential to the flow of the application
 
-# Create Account Interface
+# <span id = "CreateAccount">Create Account Interface</span>
 The Create Account Interface is where users will enter their Full Name, Email Address, Desired Username, and Password. Once users enter that information, they will click the "Create Account" button.
 * If successful, the app will bring them to the "My Available Books" interface
 * If failed, the app will display an error to show the user what went wrong
