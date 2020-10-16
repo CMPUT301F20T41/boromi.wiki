@@ -1,4 +1,7 @@
-# Welcome Interface
+# Table of Contents
+### 1. [Welcome Interface](#WelcomeInterface)
+
+## <span id = "WelcomeInterface">Welcome Interface</span>
 The Welcome Interface is the first thing Boromi users will see when they install the app. Here they are greeted with a friendly call to action which prompts them to either create an account or login with an existing account. 
 * Clicking the "Create An Account" button will bring them to the "Create Account" interface.
 * Clicking the "Login" button will bring them to the "Login" interface.
