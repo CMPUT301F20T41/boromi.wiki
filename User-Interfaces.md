@@ -8,10 +8,12 @@
 #### 7. [Search Interface](#search-interface)
 #### 8. [Map Interface](#map-interface)
 #### 9. [User Settings Interface](#user-settings-interface)
+#### 10. [Edit Contact Information Interface](#edit-contact-information-interface)
 #### 10. [Barcode Scanning Interface](#barcode-scanning-interface)
 #### 11. [Add Book Interface](#add-book-interface)
 #### 12. [Edit Book Interface](#edit-book-interface)
 #### 13. [Pick a Location Interface](#pick-a-location-interface)
+#### 13. [Book Photo Interfaces](#book-photo-interfaces)
 
 # Welcome Interface
 
@@ -62,7 +64,7 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 * **Available Books:** The User Available Books Interface shows the user all their books which nobody has requested to borrow and are not being lent out to anybody
 * **Requested Books:** The User Requested Books Interface shows the user all their books, which are being requested by other users. Users can either accept or deny requests. When the user accepts a request, all other requests for the same book are automatically denied. Users can also delete requested books, in which case all requests for that book will be denied.
 * **Accepted Books:** The User Accepted Books Interface shows the user all their books, which they have accepted to give away but have not finalized the giveaway process. Users can delete an accepted book, in which case the accepted request will be reverted
-* **Lent Books:** The User Lent Books Interface shows the user all their books currently being lent out to other users. Users can delete a book that is currently being lent out to another user, in which case any record of the book being borrowed will also be deleted.
+* **Lent Books:** The User Lent Books Interface shows all their books currently being lent out to other users. Users can delete a book that is currently being lent out to another user, in which case any record of the book being borrowed will also be deleted.
 
 ![My Books - Available](https://user-images.githubusercontent.com/39068407/96186306-7c003a00-0ef8-11eb-941f-b305f9e2beaf.png)
 ![My Books - Requests](https://user-images.githubusercontent.com/39068407/96186304-7a367680-0ef8-11eb-9165-75aaae3b5e3f.png)
@@ -120,6 +122,13 @@ The User Settings Interface allows the user to log out and view and edit their u
 * US 02.01.01
 * US 02.02.01
 
+# Edit Contact Information Interface
+The Edit Contact Information Interface allows users to change either their Email Address or their First Name. The Interface provides two text fields where users can enter their updated information and a button to confirm their changes.
+
+![Edit-Contact-Info](https://user-images.githubusercontent.com/39068407/96272593-8881a280-0f8b-11eb-817d-b9dd7edf1f82.PNG)
+### Requirements Covered
+* US 02.02.01
+
 # Barcode Scanning Interface
 The Barcode Scanning Interface allows users to scan the ISBN on the back of a book and perform an action. The Barcode Scanning Interface can be accessed by clicking the "Scan" icon on the App Bar. The Barcode Scanning Interface will be the default android camera interface. 
 
@@ -170,4 +179,43 @@ The Pick a Location Interface allows the current holder of a book to place a pin
 ![Map to Place Pin (2)](https://user-images.githubusercontent.com/42561238/96194506-bb825280-0f07-11eb-8766-b3bf08081470.png)
 
 ### Requirements Covered
-US 09.01.01
+* US 09.01.01: As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book.
+
+# Book Photo Interfaces
+The Book Photo Interfaces is a collection of Interface that allows users to add, update, or delete a photo on one of their books. Users can add/edit a photo by taking a picture or accessing a picture from their camera roll. Users can access the "Book Photo Menu" Interface (First picture below) by clicking the existing photo/avatar on one of their own books.
+
+![Camera-Menu](https://user-images.githubusercontent.com/39068407/96272592-8881a280-0f8b-11eb-8414-3fdc74148d79.PNG)
+![image 2](https://user-images.githubusercontent.com/39068407/96272591-87e90c00-0f8b-11eb-88ae-fc0dbea33324.png)
+![image 5](https://user-images.githubusercontent.com/39068407/96272589-87e90c00-0f8b-11eb-8c78-8616db36958f.png)
+
+### Requirements Covered
+* US 08.01.01: As an owner, I want to optionally attach a photograph to a book of mine.
+* US 08.02.01: As an owner, I want to delete any attached photograph for a book of mine.
+* US 08.03.01: As an owner or borrower, I want to view any attached photograph for a book.
+
+# Edit or Delete Menu Interface
+The Edit or Delete Menu Interface allows users to edit or delete one of their books. This menu can be accessed by clicking the "More/3 dots" button in the [Users Available Books Interface](#user-books-interfaces)
+
+**Note: Users should only be able to edit their books that don't have any requests, have not been accepted to borrow, are not being borrowed.**
+
+![Edit-Delete-Menu](https://user-images.githubusercontent.com/39068407/96272587-87507580-0f8b-11eb-95cb-d64290762b26.PNG)
+
+### Requirements Covered
+* **US 01.06.01:** As an owner, I want to view and edit a book description in my books.
+* **US 01.07.01:** As an owner, I want to delete a book in my books.
+
+# Delete Book Menu Interface
+The Delete Book Interface allows users to delete books owned by others. This menu can be accessed by clicking the "More/3 dots" button in the [User Books Interfaces] (#user-books-interfaces)
+
+![Delete-Menu](https://user-images.githubusercontent.com/39068407/96272585-86b7df00-0f8b-11eb-9c71-535c7f451971.PNG)
+
+### Requirements Covered
+* **US 01.07.01:** As an owner, I want to delete a book in my books.
+
+# View Other User Profile Interface
+The View Other User Profile Interface allows users to view the Name, and Email Address of another user. This interface can be accessed by tapping the username of the user on any of the interfaces where it is made available.
+
+![Other-User-Profile](https://user-images.githubusercontent.com/39068407/96272588-87e90c00-0f8b-11eb-9780-71416dc94c67.PNG)
+
+### Requirements Covered
+* **US 02.03.01**: As an owner or borrower, I want to retrieve and show the profile of a presented username.
