@@ -180,36 +180,36 @@ Project Backlog For Boromi 📚
       <tr>
          <td>US 05.01.01</td>
          <td>As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)</td>
-         <td>7</td>
          <td>High</td>
+         <td>7</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 05.02.01</td>
          <td>As an owner, I want to decline a request on one of my books.</td>
-         <td>5</td>
          <td>High</td>
+         <td>5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 05.03.01</td>
          <td>As a borrower, I want to be notified of an accepted request.</td>
-         <td>6.5</td>
          <td>High</td>
+         <td>6.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 05.04.01</td>
          <td>As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.</td>
-         <td>2.5</td>
          <td>Low</td>
+         <td>2.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 05.05.01</td>
          <td>As a requester, I want to be notified if the request on a book is declined</td>
-         <td>6.5</td>
          <td>High</td>
+         <td>6.5</td>
          <td>Not Yet</td>
       </tr>
       </tr>
@@ -231,22 +231,22 @@ Project Backlog For Boromi 📚
       <tr>
          <td>US 06.01.01</td>
          <td>As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.</td>
-         <td>5.5</td>
          <td>Medium</td>
+         <td>5.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 06.02.01</td>
          <td>As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.</td>
-         <td>4.5</td>
          <td>High</td>
+         <td>4.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 06.03.01</td>
          <td>As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.</td>
-         <td>3</td>
          <td>Low</td>
+         <td>3</td>
          <td>Not Yet</td>
       </tr>
       </tr>
@@ -268,15 +268,15 @@ Project Backlog For Boromi 📚
       <tr>
          <td>US 07.01.01</td>
          <td>As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.</td>
-         <td>5.5</td>
          <td>High</td>
+         <td>5.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 07.02.01</td>
          <td>As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.</td>
-         <td>3.5</td>
          <td>High</td>
+         <td>3.5</td>
          <td>Not Yet</td>
       </tr>
    </tbody>
@@ -297,22 +297,22 @@ Project Backlog For Boromi 📚
       <tr>
          <td>US 08.01.01</td>
          <td>As an owner, I want to optionally attach a photograph to a book of mine.</td>
-         <td>5</td>
          <td>Medium</td>
+         <td>5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 08.02.01</td>
          <td>As an owner, I want to delete any attached photograph for a book of mine.</td>
-         <td>2.5</td>
          <td>High</td>
+         <td>2.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 08.03.01</td>
          <td>As an owner or borrower, I want to view any attached photograph for a book.</td>
-         <td>2</td>
          <td>Low</td>
+         <td>2</td>
          <td>Not Yet</td>
       </tr>
       </tr>
@@ -334,15 +334,15 @@ Project Backlog For Boromi 📚
       <tr>
          <td>US 09.01.01</td>
          <td>As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.</td>
-         <td>11.5</td>
          <td>High</td>
+         <td>11.5</td>
          <td>Not Yet</td>
       </tr>
       <tr>
          <td>US 09.02.01</td>
          <td>As a borrower, I want to view the geo location of where to receive a book I will be borrowing.</td>
-         <td>4.5</td>
          <td>Medium</td>
+         <td>4.5</td>
          <td>Not Yet</td>
       </tr>
    </tbody>
