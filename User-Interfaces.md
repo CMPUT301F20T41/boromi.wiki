@@ -56,7 +56,7 @@ The Forgot Password Interface is where users will go if they have forgotten thei
 * If successful, a link to reset the user's password will be sent to the entered email address.
 * If failed, the app will display an error to show the user what went wrong.
 
-![Forgot Password](https://user-images.githubusercontent.com/39068407/96280349-19a94700-0f95-11eb-8ffc-fd5a604d07b0.png)
+![Forgot Password](https://user-images.githubusercontent.com/39068407/96299921-ff319680-0fb1-11eb-88b0-dea6d08396ae.png)
 
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and contact information.
