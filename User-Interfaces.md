@@ -40,23 +40,23 @@ The Create Account Interface is where users will enter their Full Name, Email Ad
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
 
 # Login Interface
-The Login Interface is where users will attempt to login with their Username and Password. Once a user enters their credentials, they will click the "Login" button.
+The Login Interface is where users will attempt to login with their Email Address and Password. Once a user enters their credentials, they will click the "Login" button.
 * If successful, the app will bring them to the "My Available Books" interface
 * If failed, the app will display an error to show the user what went wrong
 
-Users may not always remember the password to their account, so we added a "Forgot Password" button, which will redirect users to the "Forgot Password" interface.
+Users may not always remember the password to their account, so we added a "Forgot Password" button, which will redirect users to the [Forgot Password Interface](#forgot-password-interface).
 
-![Login](https://user-images.githubusercontent.com/39068407/96183836-c41d5d80-0ef4-11eb-9f7e-ef2a6848a87c.png)
+![Login](https://user-images.githubusercontent.com/39068407/96280350-19a94700-0f95-11eb-97f6-c91b90f2a557.png)
 
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
 
 # Forgot Password Interface
-The Forgot Password Interface is where users will go if they have forgotten their password. The user will input their username to the provided text field and click the "Send" button.
-* If successful, a link to reset the user's password will be sent to the email address corresponding to the entered username
-* If failed, the app will display an error to show the user what went wrong
+The Forgot Password Interface is where users will go if they have forgotten their password. The user will input their Email Address to the provided text field and click the "Send" button.
+* If successful, a link to reset the user's password will be sent to the entered email address.
+* If failed, the app will display an error to show the user what went wrong.
 
-![Forgot Password](https://user-images.githubusercontent.com/39068407/96184462-bd431a80-0ef5-11eb-835c-a6bc851f72dd.png)
+![Forgot Password](https://user-images.githubusercontent.com/39068407/96280349-19a94700-0f95-11eb-8ffc-fd5a604d07b0.png)
 
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
@@ -70,8 +70,8 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 
 ![My Books - Available](https://user-images.githubusercontent.com/39068407/96186306-7c003a00-0ef8-11eb-941f-b305f9e2beaf.png)
 ![My Books - Requests](https://user-images.githubusercontent.com/39068407/96186304-7a367680-0ef8-11eb-9165-75aaae3b5e3f.png)
-![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96186297-76a2ef80-0ef8-11eb-8850-6c524fab7a26.png)
-![My Books - Lent](https://user-images.githubusercontent.com/39068407/96188989-f206a000-0efc-11eb-9578-ad9b77d243f7.png)
+![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96280356-1a41dd80-0f95-11eb-8fee-968e8035b92d.png)
+![My Books - Lent](https://user-images.githubusercontent.com/39068407/96280353-19a94700-0f95-11eb-97dd-d85574595d2e.png)
 
 ### Requirements Covered
 * **US 01.03.01:** As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.
@@ -128,8 +128,8 @@ The Other Books Interfaces is a set of interfaces where users can see books they
 * **Borrowed Books:** The Other Borrowed BooksInterface shows the user all the books they are currently borrowing. For each book in this interface, the user can click a "Return" button, which will take them to the "Place Pin For Exchange" interface.
 
 ![Their Books - Requested](https://user-images.githubusercontent.com/39068407/96189777-5e35d380-0efe-11eb-9501-addad1d4c919.png)
-![Their Books - Borrowed](https://user-images.githubusercontent.com/39068407/96187595-87ecfb80-0efa-11eb-8fa2-c59ddbd861c5.png)
-![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96187596-87ecfb80-0efa-11eb-99dc-e2af42139899.png)
+![Their Books - Borrowed](https://user-images.githubusercontent.com/39068407/96280348-1910b080-0f95-11eb-9d7a-261e60358595.png)
+![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96280344-18781a00-0f95-11eb-9fb0-5cab2d81de70.png)
 
 ### Requirements Covered
 * **US 04.02.01:** As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. (Requested Books Interface)
