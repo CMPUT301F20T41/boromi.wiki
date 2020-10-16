@@ -1,4 +1,4 @@
-# Entities
+# Entities / Collections
 ## Users
 A **UUID** will uniquely identify users. When a user creates an account, firebase assigns that user an immutable UUID.
 
