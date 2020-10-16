@@ -69,7 +69,7 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 * **Lent Books:** The User Lent Books Interface shows all their books currently being lent out to other users. Users can delete a book that is currently being lent out to another user, in which case any record of the book being borrowed will also be deleted.
 
 ![My Books - Available](https://user-images.githubusercontent.com/39068407/96186306-7c003a00-0ef8-11eb-941f-b305f9e2beaf.png)
-![My Books - Requests](https://user-images.githubusercontent.com/39068407/96186304-7a367680-0ef8-11eb-9165-75aaae3b5e3f.png)
+![My Books - Requests](https://user-images.githubusercontent.com/39068407/96280886-c5eb2d80-0f95-11eb-95ce-afc8dd6afa82.png)
 ![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96280356-1a41dd80-0f95-11eb-8fee-968e8035b92d.png)
 ![My Books - Lent](https://user-images.githubusercontent.com/39068407/96280353-19a94700-0f95-11eb-97dd-d85574595d2e.png)
 
