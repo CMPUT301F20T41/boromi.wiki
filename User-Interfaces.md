@@ -35,7 +35,7 @@ The Create Account Interface is where users will enter their Full Name, Email Ad
 ![Create Account](https://user-images.githubusercontent.com/39068407/96183266-e1056100-0ef3-11eb-8517-4e1d1ab6859d.png)
 
 ### Requirements Covered
-* Contributes to US 02.01.01
+* **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
 
 # Login Interface
 The Login Interface is where users will attempt to login with their Username and Password. Once a user enters their credentials, they will click the "Login" button.
@@ -47,7 +47,7 @@ Users may not always remember the password to their account, so we added a "Forg
 ![Login](https://user-images.githubusercontent.com/39068407/96183836-c41d5d80-0ef4-11eb-9f7e-ef2a6848a87c.png)
 
 ### Requirements Covered
-* Contributes to US 02.01.01
+* **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
 
 # Forgot Password Interface
 The Forgot Password Interface is where users will go if they have forgotten their password. The user will input their username to the provided text field and click the "Send" button.
@@ -57,7 +57,7 @@ The Forgot Password Interface is where users will go if they have forgotten thei
 ![Forgot Password](https://user-images.githubusercontent.com/39068407/96184462-bd431a80-0ef5-11eb-835c-a6bc851f72dd.png)
 
 ### Requirements Covered
-* Contributes to US 02.01.01
+* **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
 
 # User Books Interfaces
 The User Books Interfaces is a set of interfaces where users can see their available books, requested books, accepted books, and lent books. Each of the 4 categories has its own tab
@@ -72,10 +72,13 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 ![My Books - Lent](https://user-images.githubusercontent.com/39068407/96188989-f206a000-0efc-11eb-9578-ad9b77d243f7.png)
 
 ### Requirements Covered
-* US 01.03.01
-* US 04.03.01 (User Requests Interface)
-* US 04.04.01 (User Requests Interface)
-* US 05.01.01 (User Requests Interface)
+* **US 01.03.01:** As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.
+* **US 01.04.01:** As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
+* **US 01.05.01:** As an owner, I want to view a list of all my books, filtered by status.
+* **US 04.03.01:** As an owner, I want to be notified of a request. (User Requests Interface)
+* **US 04.04.01:** As an owner, I want to view all the requests on one of my books. (User Requests Interface)
+* **US 05.01.01:** As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.) (User Requests Interface)
+* **US 05.02.01:** As an owner, I want to decline a request on one of my books. (User Requests Interface)
 
 
 # Other Books Interfaces
@@ -89,10 +92,10 @@ The Other Books Interfaces is a set of interfaces where users can see books they
 ![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96187596-87ecfb80-0efa-11eb-99dc-e2af42139899.png)
 
 ### Requirements Covered
-* US 04.02.01 (Requested Books Interface)
-* US 05.03.01 (Accepted Books Interface)
-* US 05.04.01 (Accepted Books Interface)
-* US 06.03.01 (Borrowing Books Interface)
+* **US 04.02.01:** As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. (Requested Books Interface)
+* **US 05.03.01:** As a borrower, I want to be notified of an accepted request. (Accepted Books Interface)
+* **US 05.04.01:** As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. (Accepted Books Interface)
+* **US 06.03.01:** As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. (Borrowing Books Interface)
 
 # Search Interface
 The Search Interface is used for searching for books to borrow by a keyword in the name of the book. The search results will show a list of books that are either available or requested by other users. Each search result will show the Title, Author, ISBN, Owning User, Image, and Status for the book. Each search result will also present a "Place Request" button, which will allow the user to place a request on that book.
@@ -100,9 +103,9 @@ The Search Interface is used for searching for books to borrow by a keyword in t
 ![Search](https://user-images.githubusercontent.com/39068407/96187864-f467fa80-0efa-11eb-8be1-8adc714e30c9.png)
 
 ### Requirements Covered
-* US 03.01.01
-* US 03.02.01
-* US 04.01.01
+* **US 03.01.01:** As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.
+* **US 03.02.01:** As a borrower, I want search results to show each book with its description, owner username, and status.
+* **US 04.01.01:** As a borrower, I want to request a book that is not currently accepted or borrowed.
 
 # Map Interface
 The Map Interface allows the user to view the locations of all their returns and pickups. The pins can be tapped to reveal which book is to be exchanged at the location.
@@ -111,7 +114,7 @@ The Map Interface allows the user to view the locations of all their returns and
 ![Map for Meetups](https://user-images.githubusercontent.com/42561238/96194208-1ebfb500-0f07-11eb-8844-8164d3ffb4ad.png)
 
 ### Requirements Covered
-* US 09.02.01
+* **US 09.02.01:** As a borrower, I want to view the geolocation of where to receive a book I will be borrowing.
 
 
 # User Settings Interface
@@ -119,15 +122,14 @@ The User Settings Interface allows the user to log out and view and edit their u
 
 ![Settings](https://user-images.githubusercontent.com/42561238/96193695-f8e5e080-0f05-11eb-9894-3e551fb996e8.png)
 ### Requirements Covered
-* US 02.01.01
-* US 02.02.01
+* **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and my contact information.
 
 # Edit Contact Information Interface
 The Edit Contact Information Interface allows users to change either their Email Address or their First Name. The Interface provides two text fields where users can enter their updated information and a button to confirm their changes.
 
 ![Edit-Contact-Info](https://user-images.githubusercontent.com/39068407/96272593-8881a280-0f8b-11eb-817d-b9dd7edf1f82.PNG)
 ### Requirements Covered
-* US 02.02.01
+* **US 02.02.01:** As an owner or borrower, I want to edit the contact information in my profile.
 
 # Barcode Scanning Interface
 The Barcode Scanning Interface allows users to scan the ISBN on the back of a book and perform an action. The Barcode Scanning Interface can be accessed by clicking the "Scan" icon on the App Bar. The Barcode Scanning Interface will be the default android camera interface. 
@@ -151,11 +153,11 @@ If the book is one in which an owner is getting back from an owner, a "Finalize 
 ![Owner Confirming](https://user-images.githubusercontent.com/39068407/96191970-609a2c80-0f02-11eb-8b67-d78b7ff50f4b.png)
 
 ### Requirements Covered
-* US 01.02.01
-* US 06.01.01
-* US 06.02.01
-* US 07.01.01
-* US 07.02.01
+* **US 01.02.01:** As an owner, I want the book description by scanning it off the book (at least the ISBN).
+* **US 06.01.01:** As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+* **US 06.02.01:** As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
+* **US 07.01.01:** As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+* **US 07.02.01:** As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
 # Add Book Interface
 The Add Book Interface allows users to add a book to their collection. The Add Book Interface can be accessed by clicking the "Add" button in the app bar. To add a book, users must enter the title, author and ISBN of the book (Adding an image is optional)
@@ -163,7 +165,7 @@ The Add Book Interface allows users to add a book to their collection. The Add B
 ![Add-Book](https://user-images.githubusercontent.com/39068407/96194177-0c457b80-0f07-11eb-91a0-8f16ed565e88.PNG)
 
 ### Requirements Covered
-* US 01.01.01
+* US 01.01.01: As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 
 # Edit Book Interface
 The Edit Book Interface allows users to edit information for a book in their collection. The Edit Book Interface can be accessed by clicking the "3 dot/more" button in the "My Available Books" Interface.
@@ -171,7 +173,7 @@ The Edit Book Interface allows users to edit information for a book in their col
 ![Edit-Book](https://user-images.githubusercontent.com/39068407/96194174-0bace500-0f07-11eb-89a0-a349070f5de9.PNG)
 
 ### Requirements Covered
-* US 01.06.01
+* **US 01.06.01:** As an owner, I want to view and edit a book description in my books.
 
 # Pick a Location Interface
 The Pick a Location Interface allows the current holder of a book to place a pin at the location they want to meet to exchange the book. Once the pin is placed, the user must confirm the position.
@@ -179,7 +181,7 @@ The Pick a Location Interface allows the current holder of a book to place a pin
 ![Map to Place Pin (2)](https://user-images.githubusercontent.com/42561238/96194506-bb825280-0f07-11eb-8766-b3bf08081470.png)
 
 ### Requirements Covered
-* US 09.01.01: As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book.
+* **US 09.01.01:** As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book.
 
 # Book Photo Interfaces
 The Book Photo Interfaces is a collection of Interface that allows users to add, update, or delete a photo on one of their books. Users can add/edit a photo by taking a picture or accessing a picture from their camera roll. Users can access the "Book Photo Menu" Interface (First picture below) by clicking the existing photo/avatar on one of their own books.
