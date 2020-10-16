@@ -68,10 +68,10 @@ The User Books Interfaces is a set of interfaces where users can see their avail
 * **Accepted Books:** The User Accepted Books Interface shows the user all their books, which they have accepted to give away but have not finalized the giveaway process. Users can delete an accepted book, in which case the accepted request will be reverted
 * **Lent Books:** The User Lent Books Interface shows all their books currently being lent out to other users. Users can delete a book that is currently being lent out to another user, in which case any record of the book being borrowed will also be deleted.
 
-![My Books - Available](https://user-images.githubusercontent.com/39068407/96186306-7c003a00-0ef8-11eb-941f-b305f9e2beaf.png)
-![My Books - Requests](https://user-images.githubusercontent.com/39068407/96280886-c5eb2d80-0f95-11eb-95ce-afc8dd6afa82.png)
-![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96280356-1a41dd80-0f95-11eb-8fee-968e8035b92d.png)
-![My Books - Lent](https://user-images.githubusercontent.com/39068407/96280353-19a94700-0f95-11eb-97dd-d85574595d2e.png)
+![My Books - Available](https://user-images.githubusercontent.com/39068407/96300489-d52ca400-0fb2-11eb-8714-b6edd9a3c3f7.png)
+![My Books - Requests](https://user-images.githubusercontent.com/39068407/96300487-d4940d80-0fb2-11eb-8596-c834a7502635.png)
+![My Books - Accepted](https://user-images.githubusercontent.com/39068407/96300486-d4940d80-0fb2-11eb-870a-dc20696a4fc6.png)
+![My Books - Lent](https://user-images.githubusercontent.com/39068407/96300485-d3fb7700-0fb2-11eb-9fa7-b98540e4ccdb.png)
 
 ### Requirements Covered
 * **US 01.03.01:** As an owner or borrower, I want a book to have a status to be one of available, requested, accepted, or borrowed.
@@ -113,8 +113,8 @@ The Edit or Delete Menu Interface allows users to edit or delete one of their bo
 The Book Photo Interfaces is a collection of Interface that allows users to add, update, or delete a photo on one of their books. Users can add/edit a photo by taking a picture or accessing a picture from their camera roll. Users can access the "Book Photo Menu" Interface (First picture below) by clicking the existing photo/avatar on one of their own books.
 
 ![Camera-Menu](https://user-images.githubusercontent.com/39068407/96272592-8881a280-0f8b-11eb-8414-3fdc74148d79.PNG)
-![image 2](https://user-images.githubusercontent.com/39068407/96272591-87e90c00-0f8b-11eb-88ae-fc0dbea33324.png)
-![image 5](https://user-images.githubusercontent.com/39068407/96272589-87e90c00-0f8b-11eb-8c78-8616db36958f.png)
+![image 5](https://user-images.githubusercontent.com/39068407/96300815-7287d800-0fb3-11eb-8c89-d52c89b58a2b.png)
+![image 2](https://user-images.githubusercontent.com/39068407/96300818-74519b80-0fb3-11eb-9159-cb2013d5fa42.png)
 
 ### Requirements Covered
 * US 08.01.01: As an owner, I want to attach a photograph to a book of mine optionally.
@@ -127,9 +127,9 @@ The Other Books Interfaces is a set of interfaces where users can see books they
 * **Accepted Books:** The Other Accepted Books Interface shows the user all the books they have been accepted to borrow. For each book in this interface, the can click a "See Location" button, which will take the user to the "Book Exchange Map" interface where they can see the location where the exchange will take place
 * **Borrowed Books:** The Other Borrowed BooksInterface shows the user all the books they are currently borrowing. For each book in this interface, the user can click a "Return" button, which will take them to the "Place Pin For Exchange" interface.
 
-![Their Books - Requested](https://user-images.githubusercontent.com/39068407/96189777-5e35d380-0efe-11eb-9501-addad1d4c919.png)
-![Their Books - Borrowed](https://user-images.githubusercontent.com/39068407/96280348-1910b080-0f95-11eb-9d7a-261e60358595.png)
-![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96280344-18781a00-0f95-11eb-9fb0-5cab2d81de70.png)
+![Their Books - Borrowed](https://user-images.githubusercontent.com/39068407/96300675-32c0f080-0fb3-11eb-93d4-a5be34723170.png)
+![Their Books - Requested](https://user-images.githubusercontent.com/39068407/96300680-35234a80-0fb3-11eb-9f19-4f1a535b8fbe.png)
+![Their Books - Accepted](https://user-images.githubusercontent.com/39068407/96300696-3a809500-0fb3-11eb-91b2-69e6d1fdaded.png)
 
 ### Requirements Covered
 * **US 04.02.01:** As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. (Requested Books Interface)
@@ -140,7 +140,7 @@ The Other Books Interfaces is a set of interfaces where users can see books they
 # Search Interface
 The Search Interface is used for searching for books to borrow by a keyword in the name of the book. The search results will show a list of books that are either available or requested by other users. Each search result will show the Title, Author, ISBN, Owning User, Image, and Status for the book. Each search result will also present a "Place Request" button, which will allow the user to place a request on that book.
 
-![Search](https://user-images.githubusercontent.com/39068407/96187864-f467fa80-0efa-11eb-8be1-8adc714e30c9.png)
+![Search](https://user-images.githubusercontent.com/39068407/96300788-656ae900-0fb3-11eb-8e41-5e5e4ece8cc7.png)
 
 ### Requirements Covered
 * **US 03.01.01:** As a borrower, I want to specify a keyword and search for all books that are not currently accepted or borrowed whose description contains the keyword.
@@ -150,8 +150,7 @@ The Search Interface is used for searching for books to borrow by a keyword in t
 # Map Interface
 The Map Interface allows the user to view the locations of all their returns and pickups. The pins can be tapped to reveal which book is to be exchanged at the location.
 
-![Map book](https://user-images.githubusercontent.com/42561238/96194198-19fb0100-0f07-11eb-9b8a-d745d671695a.png)
-![Map for Meetups](https://user-images.githubusercontent.com/42561238/96194208-1ebfb500-0f07-11eb-8844-8164d3ffb4ad.png)
+![Map for Meetups](https://user-images.githubusercontent.com/39068407/96300798-6b60ca00-0fb3-11eb-8606-fc32f73c3294.png)
 
 ### Requirements Covered
 * **US 09.02.01:** As a borrower, I want to view the geolocation of where to receive a book I will be borrowing.
@@ -159,7 +158,7 @@ The Map Interface allows the user to view the locations of all their returns and
 # Pick a Location Interface
 The Pick a Location Interface allows the current holder of a book to place a pin at the location they want to meet to exchange the book. Once the pin is placed, the user must confirm the position.
 
-![Map to Place Pin (2)](https://user-images.githubusercontent.com/42561238/96194506-bb825280-0f07-11eb-8766-b3bf08081470.png)
+![Map to Place Pin](https://user-images.githubusercontent.com/39068407/96300795-69970680-0fb3-11eb-986d-187307e28e53.png)
 
 ### Requirements Covered
 * **US 09.01.01:** As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book.
@@ -167,7 +166,8 @@ The Pick a Location Interface allows the current holder of a book to place a pin
 # User Settings Interface
 The User Settings Interface allows the user to log out and view and edit their user profile. The user can edit their profile by clicking the pencil icon next to their information.
 
-![Settings](https://user-images.githubusercontent.com/42561238/96193695-f8e5e080-0f05-11eb-9894-3e551fb996e8.png)
+![Settings](https://user-images.githubusercontent.com/39068407/96300808-70257e00-0fb3-11eb-8a88-29ac1adb3338.png)
+
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and contact information.
 
@@ -189,23 +189,23 @@ The Edit Contact Information Interface allows users to change either their Email
 # Barcode Scanning Interface
 The Barcode Scanning Interface allows users to scan the ISBN on the back of a book and perform an action. The Barcode Scanning Interface can be accessed by clicking the "Scan" icon on the App Bar. The Barcode Scanning Interface will be the default android camera interface. 
 
-![Scanner](https://user-images.githubusercontent.com/39068407/96191968-60019600-0f02-11eb-8da1-6bafd2988d78.png)
+![Scanner](https://user-images.githubusercontent.com/39068407/96300800-6dc32400-0fb3-11eb-811a-5d4141170b34.png)
 
 If the book is one which an owner has accepted to give away, then a "Start Giveaway Process" action will popup.
 
-![Owner Initializing](https://user-images.githubusercontent.com/39068407/96191967-5f68ff80-0f02-11eb-9aea-16c527bb0965.png)
+![Owner Initializing](https://user-images.githubusercontent.com/39068407/96301262-28532680-0fb4-11eb-8854-a2dd3f62c657.png)
 
 If the book is one which a borrower has been accepted to borrow, then a "Finalize Giveaway Process" action will popup.
 
-![Borrower Confirming](https://user-images.githubusercontent.com/39068407/96191962-5ed06900-0f02-11eb-8e1b-31de5e922eeb.png)
+![Borrower Confirming](https://user-images.githubusercontent.com/39068407/96301261-28532680-0fb4-11eb-8162-b7edbcbb0d2b.png)
 
 If the book is one which a borrower is borrowing and has chosen to return, a "Initialize Return Process" action will popup.
 
-![Borrower Initializing](https://user-images.githubusercontent.com/39068407/96191971-609a2c80-0f02-11eb-8d9e-a9cb5b50d47a.png)
+![Borrower Initializing](https://user-images.githubusercontent.com/39068407/96301260-28532680-0fb4-11eb-92ab-e5a22dd519a8.png)
 
 If the book is one in which an owner is getting back from an owner, a "Finalize Return Process" action will popup.
 
-![Owner Confirming](https://user-images.githubusercontent.com/39068407/96191970-609a2c80-0f02-11eb-8b67-d78b7ff50f4b.png)
+![Owner Confirming](https://user-images.githubusercontent.com/39068407/96301257-27ba9000-0fb4-11eb-981d-0763e3521e77.png)
 
 ### Requirements Covered
 * **US 01.02.01:** As an owner, I want the book description by scanning it off the book (at least the ISBN).
