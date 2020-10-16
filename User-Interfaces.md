@@ -1,9 +1,16 @@
 # Table of Contents
-* #### [Welcome Interface](#Welcome)
-* #### [Create Account Interface](#CreateAccount)
+#### 1. [Welcome Interface](#welcome-interface)
+#### 2. [Create Account Interface](#create-account-interface)
+#### 3. [Login Interface](#login-interface)
+#### 4. [Forgot Password Interface](#forgot-password-interface)
+#### 5. [User Books Interfaces](#user-books-interfaces)
+#### 6. [Other Books Interfaces](#other-books-interfaces)
+#### 7. [Search Interface](#search-interface)
+#### 9. [Barcode Scanning Interface](#barcode-scanning-interface)
+#### 10. [Add Book Interface](#add-book-interface)
+#### 11. [Edit Book Interface](#edit-book-interface)
 
-
-# <span id = "Welcome">Welcome Interface</span>
+# Welcome Interface
 
 The Welcome Interface is the first thing Boromi users will see when they install the app. Here they are greeted with a friendly call to action which prompts them to either create an account or login with an existing account. 
 * Clicking the "Create An Account" button will bring them to the "Create Account" interface.
@@ -14,7 +21,7 @@ The Welcome Interface is the first thing Boromi users will see when they install
 ### Requirements Covered
 This interface doesn't explicitly cover any requirements but is essential to the flow of the application
 
-# <span id = "CreateAccount">Create Account Interface</span>
+# Create Account Interface
 
 The Create Account Interface is where users will enter their Full Name, Email Address, Desired Username, and Password. Once users enter that information, they will click the "Create Account" button.
 * If successful, the app will bring them to the "My Available Books" interface
