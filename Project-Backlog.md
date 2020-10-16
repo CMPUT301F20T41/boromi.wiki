@@ -231,7 +231,7 @@ Project Backlog For Boromi 📚
       <tr>
          <td>US 06.01.01</td>
          <td>As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.</td>
-         <td>Medium</td>
+         <td>High</td>
          <td>5.5</td>
          <td>Not Yet</td>
       </tr>
