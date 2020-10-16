@@ -34,7 +34,7 @@ The Create Account Interface is where users will enter their Full Name, Email Ad
 * If successful, the app will bring them to the "My Available Books" interface
 * If failed, the app will display an error to show the user what went wrong
 
-![Create Account](https://user-images.githubusercontent.com/39068407/96183266-e1056100-0ef3-11eb-8517-4e1d1ab6859d.png)
+![Create Account](https://user-images.githubusercontent.com/39068407/96300095-3bfd8d80-0fb2-11eb-9bd9-b110fec2c09d.png)
 
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and contact information.
@@ -46,7 +46,7 @@ The Login Interface is where users will attempt to login with their Email Addres
 
 Users may not always remember the password to their account, so we added a "Forgot Password" button, which will redirect users to the [Forgot Password Interface](#forgot-password-interface).
 
-![Login](https://user-images.githubusercontent.com/39068407/96280350-19a94700-0f95-11eb-97f6-c91b90f2a557.png)
+![Login](https://user-images.githubusercontent.com/39068407/96300090-3acc6080-0fb2-11eb-9af7-e4d59e15df19.png)
 
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and contact information.
@@ -56,7 +56,7 @@ The Forgot Password Interface is where users will go if they have forgotten thei
 * If successful, a link to reset the user's password will be sent to the entered email address.
 * If failed, the app will display an error to show the user what went wrong.
 
-![Forgot Password](https://user-images.githubusercontent.com/39068407/96299921-ff319680-0fb1-11eb-88b0-dea6d08396ae.png)
+![Forgot Password](https://user-images.githubusercontent.com/39068407/96300089-3acc6080-0fb2-11eb-84ea-b3165ff651fc.png)
 
 ### Requirements Covered
 * **US 02.01.01:** As an owner or borrower, I want a profile with a unique username and contact information.
