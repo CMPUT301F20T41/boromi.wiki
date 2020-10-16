@@ -1,5 +1,3 @@
-# Still In Progress
-
 # Entities
 ## Users
 A **UUID** will uniquely identify users. When a user creates an account, firebase assigns that user an immutable UUID.
@@ -37,35 +35,20 @@ A **UUID** will uniquely identify books. When a user creates a book, we will hav
   * This field will be NULL if the book is not in the requested state.
 
 # Relationships
-I decided that it makes the most sense for the User and Book collections to be root-level.
+Having both the user and book collections as root-level collections is likely the optimal solution for our application and its use cases.
 
-## Root Level Collections
-Root
- |
- |--Users
- |
- |--Books
-
-## Subcollections
-Root
- |
- |--Users
-      |
-      |--Books
-
-## Nested Collections
-Root
- |
- |--Users
-
+## Use Cases using Root-Level Collections
 ### Adding a book
-To add a book, we just need to insert it into the root-level books collection and add it to the user's book field.
-**Note:** Nesting the books data under each user is a more optimal solution to this use case since
+To add a book, we need to insert it into the root-level books collection and add it to the user's book field.
+**Note:** Nesting the books data under each user is a more optimal solution to this use case since we only have to update in one place
+
+### Editing a book
+To edit a book, we need to update the document with the corresponding book id.
 
 ### Loading all of a user's owned books
 To load all of a user's books, we will need to access the books field in the user's document and then fetch information for each book.
 
-**Note:** Nesting the books data under each user is a more optimal solution to this use case
+**Note:** Nesting the book's data under each user is a more optimal solution to this use case since it can be done with 1 query. With root-level collections, we have to make 1 query for each book owned by the user.
 
 ### Loading all of a borrower's requested, borrowed, and accepted to borrow books
 To load all the books which the user has requested, borrowed or been accepted to borrow, we have to query documents in the root level books collection.
@@ -73,10 +56,14 @@ To load all the books which the user has requested, borrowed or been accepted to
 * If a user appears in the books **borrower** field, and the book's status is **accepted**, or * **accepted-awaiting-borrower-scan** then add the book to the user's accepted books.
 * If a user appears in the books **borrower** field, and the book's status is **borrowing**, **returning**, or **returning-awaiting-owner-scan** then add the book to the user's borrowed books.
 
-**Note:** Root Level Collections is the best solution to this use case
+**Note:** Root Level Collections is the best solution to this use case since we don't have to perform nested queries, and we only get the information that we need.
 
 ### Searching for books which are requested or available
-To search for requested or available books, we have to query across the root-level books collection
+To search for requested or available books, we have to query across the root-level books collection.
 
-**Note:** Root Level Collections is the best solution to this use case
+**Note:** Root Level Collections is the best solution to this use case since we don't have to perform nested queries.
 
+### Fetching another user's contact information
+To get another user's contact information, we need to query the user's collection by their username, then fetch the resulting document.
+
+**Note:** Root Level Collections is the best solution to this use case since we won't load more data than we need.
