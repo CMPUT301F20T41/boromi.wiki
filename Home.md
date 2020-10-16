@@ -1,1 +1,1 @@
-Welcome to the BoRoMi wiki!
+Welcome to the Boromi wiki!
