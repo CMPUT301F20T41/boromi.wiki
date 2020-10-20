@@ -7,6 +7,7 @@
   * [Create a new branch locally](#create-a-new-branch-locally)
   * [Work on Issue](#work-on-issue)
   * [Push changes to the repository](#push-changes-to-the-repository)
+  * [I Think I am Done](#i-think-i-am-done)
   * [Create a Pull Request](#create-a-pull-request)
   * [Code Reviews](#code-reviews)
   * [Uh Oh My Code Failed the Code Review](#uh-oh-my-code-failed-the-code-review)
@@ -39,7 +40,7 @@ If there's more than 1 deliverable, create a numbered list of deliverables, like
 ```
 #### Step 2: Attach Labels
 After you've filled out the template for your issue, you need to give it a set of labels. Each issue should have 4 labels: Priority, Type, Status, Length
-* **Priority:** How urgent is the completion of this ticket? This tells other developers which issue to work on first.
+* **Priority:** How urgent is the completion of this issue? This tells other developers which issue to work on first.
 * **Type:** What kind of "issue" is this? Is it a bug fix, a new feature, a set of test cases that need to be created?
 * **Status:** What is the status of this issue? Has it been assigned to anyone? Is it in progress? Is it blocked by another issue?
 * **Length:** How long should it take to complete this issue?
@@ -49,7 +50,7 @@ After you've filled out the template for your issue, you need to give it a set o
 You also need to attach your issue to a project board. In our case, we only have one project board.
 
 #### Step 4: Attach to Milestone
-The last thing you need to do when creating an issue is attaching it to a milestone. We have four milestones (Part 1, 2, 3, 4); assign your ticket to the appropriate milestone.
+The last thing you need to do when creating an issue is attaching it to a milestone. We have four milestones (Part 1, 2, 3, 4); assign your issue to the appropriate milestone.
 
 ## Development Lifecycle
 The development lifecycle of an issue should look something like this.
@@ -83,8 +84,26 @@ This stage is done during the "Work on issue" stage. Whenever you've reached som
 2. Commit the changes ```git commit -m "Detailed description of work done"```
 3. Push the changes ```git push```
 
+### I Think I am Done
+Once you think you're done your work on the issue you need to pull in any changes to the development branch which were made while you were working on this issue.
+
+**For example:**
+1. You create your branch off of the most recent development branch on day 0
+2. Another developer merges their pull request into the development branch on day 1.
+3. You're ready to merge your code into development on day 2.
+4. Uh oh! You're now going to be merging your code into an updated development branch, this could create conflicts.
+
+To pull in any changes to the development run the following git commands
+```
+git fetch origin development
+git checkout <your-branch-name>
+git merge development
+```
+
+Upon completing this, you can move on to creating a pull request.
+
 ### Create a Pull Request
-Once you feel you have completed your ticket, create a pull request on GitHub and request a reviewer to go over your code. Use the following resource if you are unsure of how to create a pull request.
+Once you feel you have completed your issue, create a pull request on GitHub and request a reviewer to go over your code. Use the following resource if you are unsure of how to create a pull request.
 
 [GitHub Docs For Creating a Pull Request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 
