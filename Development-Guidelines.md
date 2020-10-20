@@ -9,7 +9,7 @@
   * [Push changes to the repository](#push-changes-to-the-repository)
   * [Create a Pull Request](#create-a-pull-request)
   * [Code Reviews](#code-reviews)
-  * [Uh Oh My Code Didn't pass the Code Review](#uh-oh-my-code-didn-t-pass-the-code-review)
+  * [Uh Oh My Code Failed the Code Review](#uh-oh-my-code-failed-the-code-review)
   * [Demo](#demo)
 
 ## Description
@@ -97,7 +97,7 @@ Some guidelines for performing code reviews:
 
 Here's a good resource for code review best practices: [Medium Article on Code Reviews](https://medium.com/palantir/code-review-best-practices-19e02780015f)
 
-### Uh Oh My Code Didn't pass the Code Review
+### Uh Oh My Code Failed the Code Review
 Honestly, it's a little suspicious if your code passes the code review on the first try...
 
 If your code fails the code review, analyze all the reviewer's comments and update your code to adhere to the reviewer's suggestions. Of course, don't just blindly agree with the reviewer. If you disagree with one of the reviewer's comments/suggestions, then discuss the comments with the reviewer.
