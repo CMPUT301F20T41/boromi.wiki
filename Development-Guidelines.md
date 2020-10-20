@@ -1,7 +1,16 @@
 ## Table of Contents
-1. [Description](#description) 📃
-2. [Creating Issues](#creating-issues)✏
-3. [Development Lifecycle](#development-lifecycle)🔁
+- [Description](#description)
+- [Creating Issues](#creating-issues)
+- [Development Lifecycle](#development-lifecycle)
+  * [Find an issue to complete](#find-an-issue-to-complete)
+  * [Ensure your development branch is up to date](#ensure-your-development-branch-is-up-to-date)
+  * [Create a new branch locally](#create-a-new-branch-locally)
+  * [Work on Issue](#work-on-issue)
+  * [Push changes to the repository](#push-changes-to-the-repository)
+  * [Create a Pull Request](#create-a-pull-request)
+  * [Code Reviews](#code-reviews)
+  * [Uh Oh My Code Didn't pass the Code Review](#uh-oh-my-code-didn-t-pass-the-code-review)
+  * [Demo](#demo)
 
 ## Description
 This page serves as a set of guidelines to streamline the development process and conventions to be used. This is a living document, so please add to it if you think of anything that is missing and beneficial to the developers.
