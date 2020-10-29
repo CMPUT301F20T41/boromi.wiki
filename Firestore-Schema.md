@@ -9,7 +9,6 @@ Both username and email addresses are guaranteed to be unique for all users. How
 * **email:** The email field will serve as the user's primary credential when logging in. It will also be available for other users to view.
 * **username:** The username field will not be used for authentication but rather as 'nickname.' This is how other users will identify a user.
 * **name:** The name field is simply going to be the user's full name.
-* **books:** The books field is going to be an array of book ids. Each referring to a document in the root-level book collection.
 
 ## Books
 A **UUID** will uniquely identify books. When a user creates a book, we will have to generate a UUID for the book before being saved to firestore.
@@ -18,7 +17,7 @@ A **UUID** will uniquely identify books. When a user creates a book, we will hav
 * **title:** The title of the book.
 * **author:** The author of the book.
 * **isbn:** The 13-Digit International Standard Book Number of the Book.
-* **owner:** The UUID of the book owner.
+* **owner:** The username of the book owner.
 * **status:** One of the following strings
   * **available:** This book has no requests on it. This book has not been accepted for borrowing. This book is not being borrowed
   * **requested:** This book has at least 1 request, none of which have been accepted.
