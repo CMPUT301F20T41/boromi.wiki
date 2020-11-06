@@ -32,6 +32,7 @@
       <tr>
          <td>US 02.01.01<\td>
          <td>As an owner or borrower, I want a profile with a unique username and my contact information.<\td>
+         <td>Awaiting Hotfix For Unique Username<\td>
       </tr>
       <tr>
          <td>US 02.02.01<\td>
