@@ -88,6 +88,7 @@
 ## Additional Features
 * Dependency Injection - Dagger
 * Executor Service for Concurrent & Async tasks
+* Used Mockito Testing Framework for Unit Test
 * Beautiful UI/UX
 * Users have the ability to reset their password.
 
