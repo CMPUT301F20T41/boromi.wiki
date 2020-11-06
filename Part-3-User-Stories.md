@@ -30,17 +30,13 @@
          <td>As an owner, I want to delete a book in my books.<\td>
       </tr>
       <tr>
-         <td>US 02.01.01<\td>
-         <td>As an owner or borrower, I want a profile with a unique username and my contact information.<\td>
-         <td>Awaiting Hotfix For Unique Username<\td>
-      </tr>
-      <tr>
          <td>US 02.02.01<\td>
          <td>As an owner or borrower, I want to edit the contact information in my profile.<\td>
       </tr>
       <tr>
          <td>US 03.01.01<\td>
          <td>As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.<\td>
+         <td>Awaiting Hotfix For Search<\td>
       </tr>
       <tr>
          <td>US 03.02.01<\td>
@@ -104,6 +100,10 @@
       <tr>
          <td>US 01.02.01<\td>
          <td>As an owner, I want the book description by scanning it off the book (at least the ISBN).<\td>
+      </tr>
+      <tr>
+         <td>US 02.01.01<\td>
+         <td>As an owner or borrower, I want a profile with a unique username and my contact information.<\td>
       </tr>
       <tr>
          <td>US 02.03.01<\td>
