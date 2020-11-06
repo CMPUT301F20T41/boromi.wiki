@@ -1,5 +1,5 @@
 ## Part 3 User Stories For Boromi 📚
-
+Link to list of User stories each individual worked on https://docs.google.com/spreadsheets/d/1-Yuvzy0Gh32zbBF1eVICsaJf2fAbDY9mmacypXt6m5s/edit?usp=sharing
 <table class="table table-striped table-bordered">
    <thead>
       <tr>
