@@ -74,14 +74,6 @@
          <td>As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.</td>
       </tr>
       <tr>
-         <td>US 07.01.01</td>
-         <td>As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.</td>
-      </tr>
-      <tr>
-         <td>US 07.02.01</td>
-         <td>As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.</td>
-      </tr>
-      <tr>
          <td>US 08.01.01</td>
          <td>As an owner, I want to optionally attach a photograph to a book of mine.</td>
       </tr>
@@ -135,6 +127,14 @@
       <tr>
          <td>US 06.02.01</td>
          <td>As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.</td>
+      </tr>
+      <tr>
+         <td>US 07.01.01</td>
+         <td>As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.</td>
+      </tr>
+      <tr>
+         <td>US 07.02.01</td>
+         <td>As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.</td>
       </tr>
       <tr>
          <td>US 09.01.01</td>
