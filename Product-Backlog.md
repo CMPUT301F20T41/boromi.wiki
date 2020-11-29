@@ -30,7 +30,7 @@ Product Backlog For Boromi 📚
          <td>As an owner, I want the book description by scanning it off the book (at least the ISBN).<\td>
          <td>High<\td>
          <td>11<\td>
-         <td>Not Yet<\td>
+         <td>Done<\td>
       </tr>
       <tr>
          <td>US 01.03.01<\td>
@@ -83,21 +83,21 @@ Product Backlog For Boromi 📚
          <td>As an owner or borrower, I want a profile with a unique username and my contact information.<\td>
          <td>High<\td>
          <td>10<\td>
-         <td>Not Yet<\td>
+         <td>Done<\td>
       </tr>
       <tr>
          <td>US 02.02.01<\td>
          <td>As an owner or borrower, I want to edit the contact information in my profile.<\td>
          <td>Medium<\td>
          <td>4<\td>
-         <td>Not Yet<\td>
+         <td>Done<\td>
       </tr>
       <tr>
          <td>US 02.03.01<\td>
          <td>As an owner or borrower, I want to retrieve and show the profile of a presented username.<\td>
          <td>Low<\td>
          <td>5<\td>
-         <td>Not Yet<\td>
+         <td>Done<\td>
       </tr>
 </table>
 
@@ -203,14 +203,14 @@ Product Backlog For Boromi 📚
          <td>As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.</td>
          <td>Low</td>
          <td>2.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
       <tr>
          <td>US 05.05.01</td>
          <td>As a requester, I want to be notified if the request on a book is declined</td>
          <td>High</td>
          <td>6.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
       </tr>
    </tbody>
@@ -233,14 +233,14 @@ Product Backlog For Boromi 📚
          <td>As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.</td>
          <td>High</td>
          <td>5.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
       <tr>
          <td>US 06.02.01</td>
          <td>As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.</td>
          <td>High</td>
          <td>4.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
       <tr>
          <td>US 06.03.01</td>
@@ -270,14 +270,14 @@ Product Backlog For Boromi 📚
          <td>As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.</td>
          <td>High</td>
          <td>5.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
       <tr>
          <td>US 07.02.01</td>
          <td>As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.</td>
          <td>High</td>
          <td>3.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
    </tbody>
 </table>
@@ -336,14 +336,14 @@ Product Backlog For Boromi 📚
          <td>As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.</td>
          <td>High</td>
          <td>11.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
       <tr>
          <td>US 09.02.01</td>
          <td>As a borrower, I want to view the geo location of where to receive a book I will be borrowing.</td>
          <td>Medium</td>
          <td>4.5</td>
-         <td>Not Yet</td>
+         <td>Done</td>
       </tr>
    </tbody>
 </table>
