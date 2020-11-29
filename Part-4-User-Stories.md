@@ -142,3 +142,4 @@ Link to list of User stories each individual worked on https://docs.google.com/s
 * Used Mockito Testing Framework for Unit Test
 * Beautiful UI/UX
 * Users have the ability to reset their password.
+* Filtering pins on the map
